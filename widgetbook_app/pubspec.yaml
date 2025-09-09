@@ -1,0 +1,27 @@
+name: widgetbook_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  widgetbook_test:
+    path: ../
+  flutter:
+    sdk: flutter
+  # widgetbook_annotations to get the auto-gen annotations, visit https://docs.widgetbook.io/ 
+  ## .. for docs.
+  widgetbook_annotation: ^3.7.0
+  widgetbook: ^3.16.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+    #  To make the auto gen widget book 
+  widgetbook_generator: ^3.16.0
+  build_runner: ^2.7.0
+
+flutter:
+  uses-material-design: true
