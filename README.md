@@ -1,16 +1,29 @@
 # widgetbook_test
 
-A new Flutter project.
+A new Flutter project to make a full example about widgetbook package example from  Zaher Shaat developer.
 
 ## Getting Started
+<The widgetbook package docs>
+https://docs.widgetbook.io/
 
-This project is a starting point for a Flutter application.
+## VIP links
 
-A few resources to get you started if this is your first Flutter project:
+-- The widgetbook package link
+https://pub.dev/packages/widgetbook
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+-- The widgetbook_generator package link
+https://pub.dev/packages/widgetbook_generator
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+-- The widgetbook_annotaion package link
+https://pub.dev/packages/widgetbook_annotation
+
+-- The ZaherShat Flutter & Nodejs developer personal website link: 
+https://zahershaat.github.io/
+
+## Sources and references
+-- https://leancode.co/blog/moving-flutter-widgets-to-widgetbook
+-- https://medium.com/@CavinMac/widgetbook-in-flutter-crash-course-in-code-generation-approach-3f057cafac74
+-- https://docs.widgetbook.io/
+
+#FREE_PALESTINE 🇵🇸
+

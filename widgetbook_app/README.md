@@ -1,3 +1,3 @@
 # widgetbook_app
 
-A new Flutter project.
+The isolation of the widgetbook catalogue
